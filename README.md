@@ -1,5 +1,7 @@
 # ShellLab Submission (Moodle Assignment Submission Plugin)
 
+**Website:** [ShellLab on CodeLab Edu](https://codelabedu.com/linux-git-terminal-moodle) · [playground](https://codelabedu.com/play-shelllab) · [free question packs](https://codelabedu.com/packs)
+
 **ShellLab** (`assignsubmission_shelllab`) lets students work in a simulated Linux and Git terminal directly inside a Moodle **Assignment**, and lets teachers replay and inspect submitted terminal snapshots in the Moodle Grader interface.
 
 ## Requirements
